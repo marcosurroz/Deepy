@@ -27,21 +27,21 @@ canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
 #hud small{display:block;font-family:var(--fd);font-weight:400;font-size:11px;letter-spacing:.24em;text-indent:.24em;color:#c4f3ff;text-shadow:0 1px 0 rgba(0,35,65,.9),0 2px 8px rgba(0,0,0,.55);margin-bottom:3px}
 #hud .l small{text-indent:0}
 #hud .r small{text-indent:0;margin-right:-.24em}
-.num{display:inline-block;font-family:var(--fd);font-weight:400;line-height:1;color:transparent;background:linear-gradient(180deg,#fffbe0 0%,#ffe27a 38%,#ffb92e 70%,#f08a14 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 1px 0 #8a4a00) drop-shadow(0 2px 0 #8a4a00) drop-shadow(0 3px 0 #6b3800) drop-shadow(0 6px 7px rgba(0,0,0,.45))}
+.num{display:inline-block;font-family:var(--fd);font-weight:400;line-height:1;color:#ffc83d;background:none;-webkit-text-stroke:4px #a56d00;paint-order:stroke fill;filter:none}
 #hud .v{display:inline-flex;align-items:center;gap:7px}
 #hud .v .num{font-size:28px}
-#sc{font-size:62px;letter-spacing:.01em;filter:drop-shadow(0 1px 0 #8a4a00) drop-shadow(0 2px 0 #8a4a00) drop-shadow(0 3px 0 #8a4a00) drop-shadow(0 4px 0 #6b3800) drop-shadow(0 8px 9px rgba(0,0,0,.5))}
+#sc{font-size:62px;letter-spacing:.01em;-webkit-text-stroke:6px #a56d00}
 .bub{display:inline-block;width:15px;height:15px;border-radius:50%;box-sizing:border-box;border:2.5px solid #e9fdff;background:radial-gradient(circle at 32% 30%,#fff 0 18%,rgba(190,245,255,.35) 22%);box-shadow:0 2px 5px rgba(0,0,0,.4)}
 #ov{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
 #ov .p{background:var(--panel);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:2px solid rgba(255,210,63,.4);border-radius:24px;padding:22px 22px 24px;text-align:center;max-width:86vw;box-shadow:0 10px 40px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.08)}
-#ov h1{margin:0 auto;font-family:var(--fd);font-weight:400;font-size:clamp(40px,15vw,62px);line-height:1.1;letter-spacing:.04em;white-space:nowrap;display:block;width:max-content;color:transparent;background:linear-gradient(180deg,#fffbe0 0%,#ffe27a 38%,#ffb92e 70%,#f08a14 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 1px 0 #8a4a00) drop-shadow(0 2px 0 #8a4a00) drop-shadow(0 3px 0 #8a4a00) drop-shadow(0 4px 0 #6b3800) drop-shadow(0 9px 10px rgba(0,0,0,.5))}
+#ov h1{margin:0 auto;font-family:var(--fd);font-weight:400;font-size:clamp(40px,15vw,62px);line-height:1.1;letter-spacing:.04em;white-space:nowrap;display:block;width:max-content;color:#ffc83d;background:none;-webkit-text-stroke:7px #a56d00;paint-order:stroke fill;filter:none}
 #ov p{margin:10px 0 0;font-size:15px;line-height:1.5;color:#dff6ff}
 #ov p b{font-weight:700;color:#fff}
-#ov .big{font-family:var(--fd);font-weight:400;font-size:46px;line-height:1;margin:8px 0 4px;display:inline-block;color:transparent;background:linear-gradient(180deg,#fffbe0 0%,#ffe27a 38%,#ffb92e 70%,#f08a14 100%);-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 1px 0 #8a4a00) drop-shadow(0 2px 0 #8a4a00) drop-shadow(0 3px 0 #6b3800) drop-shadow(0 6px 8px rgba(0,0,0,.45))}
+#ov .big{font-family:var(--fd);font-weight:400;font-size:46px;line-height:1;margin:8px 0 4px;display:inline-block;color:#ffc83d;background:none;-webkit-text-stroke:5px #a56d00;paint-order:stroke fill;filter:none}
 #ov .rec{color:var(--gold);font-weight:700;letter-spacing:.02em}
-#ov button{display:block;margin:18px auto 0;font-family:var(--fd);font-weight:400;font-size:20px;letter-spacing:.05em;color:#3a2200;background:linear-gradient(180deg,#ffe98a,#ffc21f);border:0;border-bottom:5px solid #b87400;border-radius:30px;padding:13px 34px 11px;box-shadow:0 6px 14px rgba(0,0,0,.35);pointer-events:auto}
-#ov button:active{transform:translateY(3px);border-bottom-width:2px;margin-top:21px}
-#ov button.sec{margin-top:12px;font-family:var(--ft);font-weight:700;font-size:15px;letter-spacing:0;color:var(--ink);background:transparent;border:2px solid rgba(255,255,255,.5);border-bottom-width:2px;box-shadow:none;padding:10px 22px}
+#ov button{display:block;margin:18px auto 0;font-family:var(--fd);font-weight:400;font-size:20px;letter-spacing:.05em;color:#3a2200;background:#ffc83d;border:3px solid #a56d00;border-radius:30px;padding:12px 34px 10px;box-shadow:none;pointer-events:auto}
+#ov button:active{background:#ffb81f}
+#ov button.sec{margin-top:12px;font-family:var(--ft);font-weight:700;font-size:15px;letter-spacing:0;color:var(--ink);background:transparent;border:2px solid rgba(255,255,255,.5);box-shadow:none;padding:10px 22px}
 .hide{display:none!important}
 </style></head><body>
 <canvas id="c"></canvas>
